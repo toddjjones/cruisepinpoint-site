@@ -3,25 +3,137 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cruise PinPoint</title>
-<link rel="stylesheet" href="style.css">
+<meta name="robots" content="noindex"> <!-- Remove at launch: keeps the site out of search results -->
+<title>Cruise PinPoint: see where your cruise ship is, even offline</title>
+<meta name="description" content="Cruise PinPoint is an iPhone app for cruise passengers. See your ship on the map and the ocean depth below it, with no internet needed at sea.">
+<meta name="theme-color" content="#001a50">
+<meta property="og:title" content="Cruise PinPoint">
+<meta property="og:description" content="See your ship on the map and the ocean depth below it, with no internet needed at sea.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cruisepinpoint.com/">
+<meta property="og:image" content="https://cruisepinpoint.com/images/icon.png">
+<link rel="canonical" href="https://cruisepinpoint.com/">
+<link rel="icon" href="images/icon.png">
+<link rel="apple-touch-icon" href="images/icon.png">
+<link rel="stylesheet" href="home.css">
 </head>
 <body>
-<main>
-  <header>
-    <h1>Cruise PinPoint</h1>
-    <p class="updated">See your ship on the map and the ocean depth below it, even with no internet at sea.</p>
-  </header>
-
-  <div class="cards">
-    <a href="privacy.html"><strong>Privacy Policy</strong><span>Your location stays on your iPhone. No account, no tracking.</span></a>
-    <a href="terms.html"><strong>Terms of Use</strong><span>The rules for using the app and its subscription.</span></a>
-    <a href="mailto:support@cruisepinpoint.com"><strong>Support</strong><span>Questions or problems? Email support@cruisepinpoint.com.</span></a>
+<header class="hero">
+  <nav class="wrap" aria-label="Main">
+    <a class="brand" href="index.html"><img src="images/icon.png" alt="" width="44" height="44">Cruise PinPoint</a>
+    <a class="extra" href="#maps">Maps</a>
+    <a class="extra" href="#questions">Questions</a>
+    <a href="mailto:support@cruisepinpoint.com">Support</a>
+  </nav>
+  <div class="wrap top">
+    <div>
+      <h1>See where your ship is, even with no internet</h1>
+      <p class="lead">Cruise PinPoint shows your cruise ship on the map and how deep the ocean is below you. It uses your iPhone's GPS and maps stored on your phone, so it works far out at sea.</p>
+      <p class="soon">Coming soon to iPhone</p>
+      <p class="small">The picture shows a sample trip in the app, which is still being finished.</p>
+    </div>
+    <img class="phone" src="images/phone.webp" width="836" height="1744" alt="The app's map with a ship south of Cuba, its route from Miami to Cozumel and Grand Cayman, and a card showing speed 18.4 knots, course 310 degrees and estimated depth 14,593 feet.">
   </div>
+</header>
 
-  <footer>
-    <p>Map data © OpenStreetMap contributors. Depth data © GEBCO Compilation Group. Not for navigation.</p>
-  </footer>
+<main>
+<section class="depth">
+  <div class="wrap">
+    <h2>How deep is it down there?</h2>
+    <p class="lead">Darker blue means deeper water. The app also estimates the depth right under your ship, in feet or meters. South of Cuba, that can be more than 14,000 feet.</p>
+  </div>
+  <ul class="depths" aria-label="The map's six depth colors">
+    <li style="--d:0;background:#cdebfa">0 to 160 ft</li>
+    <li style="--d:1;background:#b4def5">160 to 650 ft</li>
+    <li style="--d:2;background:#9ccfee">650 to 3,300 ft</li>
+    <li style="--d:3;background:#86c0e6">3,300 to 6,600 ft</li>
+    <li style="--d:4;background:#71b0dd">6,600 to 13,000 ft</li>
+    <li style="--d:5;background:#5e9fd3">Over 13,000 ft</li>
+  </ul>
+</section>
+
+<section>
+  <div class="wrap split">
+    <img src="images/track.webp" width="1520" height="1120" loading="lazy" alt="A sample route on the map: a blue line with arrows from Miami to Cozumel and Grand Cayman, with numbered red pins at each port.">
+    <div>
+      <h2>Keep the route of every cruise</h2>
+      <ul class="points">
+        <li><strong>It records while your phone is locked</strong>Start a trip once, and the line follows your ship from port to port.</li>
+        <li><strong>It rests in port</strong>Recording pauses when the ship docks, to save battery, and starts again when you sail.</li>
+        <li><strong>Every stop gets a pin</strong>Tap one to see when you arrived and when you left.</li>
+        <li><strong>You can share the view</strong>Make a postcard with your own photo, your position and the ocean depth, then send it when you're back online.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="panel">
+  <div class="wrap split">
+    <div>
+      <h2>Know the port before you step ashore</h2>
+      <p class="lead">Tap a port on the map to open its guide, with no internet needed. Most of the 614 cruise ports have a short description, and many list things to see. Near port, the map zooms in to show piers and streets.</p>
+    </div>
+    <div class="port">
+      <img src="images/cozumel.webp" width="1280" height="1040" loading="lazy" alt="Street map of San Miguel de Cozumel with the cruise port marked by a blue dot.">
+      <div class="card">
+        <h3>Cozumel</h3>
+        <p class="small">Mexico</p>
+        <dl>
+          <div><dt>Money</dt><dd>Mexican peso; US dollars often accepted near the pier</dd></div>
+          <div><dt>Language</dt><dd>Spanish</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="maps">
+  <div class="wrap">
+    <h2>Maps for wherever you're sailing</h2>
+    <p class="lead">Download your region on Wi-Fi before you leave, and it stays on your phone. A map of the world's oceans comes free with the app. The 26 detailed region maps need a subscription.</p>
+    <div class="areas">
+      <div><h3>North America</h3><p>Caribbean &amp; Bahamas, East Coast, Alaska, Mexican Riviera, Hawaii, US West Coast</p></div>
+      <div><h3>Europe</h3><p>Mediterranean, Northern Europe, Atlantic Europe, Arctic Norway, Iceland &amp; Greenland</p></div>
+      <div><h3>Asia</h3><p>Japan &amp; South Korea, East Asia, Southeast Asia</p></div>
+      <div><h3>Oceania</h3><p>Australia &amp; New Zealand, South Pacific</p></div>
+      <div><h3>South America</h3><p>Atlantic Coast, Pacific Coast &amp; Patagonia</p></div>
+      <div><h3>Africa &amp; Middle East</h3><p>Arabian Gulf &amp; Red Sea, Indian Ocean, Southern Africa, West Africa &amp; Atlantic Islands</p></div>
+      <div><h3>Polar</h3><p>Antarctica</p></div>
+      <div><h3>Ocean crossings</h3><p>Panama Canal, Transatlantic, Transpacific</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="private">
+  <div class="wrap">
+    <h2>Your location stays on your iPhone</h2>
+    <p class="lead">There's no account to create, no ads and no tracking. We never receive your position, your trips or your photos. Read the <a href="privacy.html">Privacy Policy</a>.</p>
+  </div>
+</section>
+
+<section class="faq" id="questions">
+  <div class="wrap">
+    <h2>Common questions</h2>
+    <details open><summary>Do I need the ship's Wi-Fi?</summary><p>No. GPS works without Wi-Fi or a phone signal, and the maps, depths and port guides are stored on your phone. You only need internet to download maps, subscribe or share a postcard.</p></details>
+    <details><summary>Does it work inside my cabin?</summary><p>It works best on deck or near a window. Deep inside the ship, the GPS signal can be weak or missing. The app then shows your last known position and keeps looking for a signal.</p></details>
+    <details><summary>What does it cost?</summary><p>The world oceans map is free. The detailed region maps need a subscription, bought through your Apple ID. You'll see the price in the app before you buy.</p></details>
+    <details><summary>Which phones does it work on?</summary><p>iPhones with iOS 17 or later. There's no Android version yet.</p></details>
+    <details><summary>Can I use it to navigate?</summary><p>No. Positions and depths are approximate and are for interest only. Never use the app for navigation or safety decisions, and always follow the crew's instructions.</p></details>
+    <details><summary>How do I get help?</summary><p>Email <a href="mailto:support@cruisepinpoint.com">support@cruisepinpoint.com</a>.</p></details>
+  </div>
+</section>
 </main>
+
+<footer>
+  <div class="wrap">
+    <div class="links">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Use</a>
+      <a href="mailto:support@cruisepinpoint.com">support@cruisepinpoint.com</a>
+    </div>
+    <p><strong>Not for navigation.</strong> Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, prepared with <a href="https://protomaps.com">Protomaps</a>. Depth data: GEBCO Compilation Group (2026) GEBCO_2026 Grid.</p>
+    <p>© 2026 Todd Jones</p>
+  </div>
+</footer>
 </body>
 </html>
