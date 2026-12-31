@@ -22,8 +22,10 @@ banner. Adding any of those changes that, and the privacy policy.
 
 ## Keep current
 
-- The home page and both legal pages name Todd Jones as the developer. That must match the
-  App Store seller name, so change it if the app moves to a company.
+- The home page footer (copyright and trademark lines) and both legal pages
+  name Todd Jones. That must match the App Store seller name, so change it if
+  the app moves to a company.
+- Use ™ with the name, never ®, unless the name is registered with the USPTO.
 - Keep the privacy policy true: if the app starts sending anything off the
   phone (weather, an online map, analytics, a login), update it first.
 - Have a lawyer review both legal pages before launch.
